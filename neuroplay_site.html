@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neuroplay - Jogos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f6fb;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #c8b7ff;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: #3b2e66;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 15px;
+            border: none;
+        }
+        .title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #3b2e66;
+        }
+    </style>
+</head>
+<body>
+    <header>Neuroplay - Jogos Terapêuticos</header>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="title">Jogo da Memória</div>
+            <iframe src="https://games.crazygames.com/en_US/memory-match/index.html"></iframe>
+        </div>
+
+        <div class="card">
+            <div class="title">Jogo das Cores</div>
+            <iframe src="https://www.educima.com/jogos/cores/cores.html"></iframe>
+        </div>
+
+        <div class="card">
+            <div class="title">Quebra-Cabeça</div>
+            <iframe src="https://www.jigsawplanet.com/?rc=play&amp;pid=04b4ec04e29e"></iframe>
+        </div>
+
+        <div class="card">
+            <div class="title">Associação</div>
+            <iframe src="https://wordwall.net/embed/3788b00cd89e48fcbd48ed0d7bc5a53c?themeId=1&amp;templateId=5"></iframe>
+        </div>
+
+        <div class="card">
+            <div class="title">Sons</div>
+            <iframe src="https://wordwall.net/embed/e4e6d88f681940f7a1e30e8023fa0294?themeId=1&amp;templateId=5"></iframe>
+        </div>
+
+        <div class="card">
+            <div class="title">Montagem em Blocos</div>
+            <iframe src="https://tetr.io"></iframe>
+        </div>
+
+        <div class="card">
+            <div class="title">Esquema Corporal</div>
+            <iframe src="https://wordwall.net/embed/8a5a913b0d294212a3e493af8a4d79c2?themeId=1&amp;templateId=5"></iframe>
+        </div>
+
+    </div>
+
+</body>
+</html>
